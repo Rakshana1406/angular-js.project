@@ -1,0 +1,20 @@
+<h2 class="text-center mb-4"><i class="bi bi-list-stars"></i> Upcoming Birthdays</h2>
+
+<div ng-if="getUpcoming().length > 0">
+  <div class="card mb-3" ng-repeat="b in getUpcoming()">
+    <div class="card-body d-flex align-items-center justify-content-between">
+      <div>
+        <h5 class="card-title"><i class="bi bi-person-circle text-danger"></i> {{ b.name }}</h5>
+        <p class="card-text">🎂 Birthday on: {{ b.date | date:'longDate' }}</p>
+        <p class="card-text text-success">⏳ In {{ b.daysLeft }} day<span ng-if="b.daysLeft > 1">s</span></p>
+      </div>
+      <div>
+        <i class="bi bi-gift-fill display-6 text-warning"></i>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div ng-if="getUpcoming().length === 0" class="alert alert-info text-center">
+  No upcoming birthdays found. Try adding one!
+</div>

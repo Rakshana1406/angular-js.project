@@ -1,0 +1,6 @@
+<h3>🎁 Next Birthday Countdown</h3>
+<div ng-if="nextBirthday">
+  <p><strong>{{nextBirthday.name}}</strong></p>
+  <p>{{countdown.days}}d {{countdown.hours}}h {{countdown.minutes}}m {{countdown.seconds}}s</p>
+</div>
+<div ng-if="!nextBirthday">No birthdays found!</div>

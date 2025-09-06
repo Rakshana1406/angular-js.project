@@ -1,0 +1,30 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #ffe5ec, #ffc2d1);
+  margin: 0;
+  padding: 0;
+}
+.navbar {
+  background-color: #ff7aa2;
+  padding: 10px;
+  text-align: center;
+}
+.navbar a {
+  margin: 10px;
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+}
+.container {
+  padding: 20px;
+}
+h2, h3 {
+  color: #c9184a;
+}
+button {
+  background-color: #ff7aa2;
+  color: white;
+  padding: 8px 12px;
+  border: none;
+  border-radius: 5px;
+}
